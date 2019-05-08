@@ -23,3 +23,8 @@
 [Water Drilling 101](https://youtu.be/MeeYy-dVzJU)
 
 [NOAH Certified Standard](https://noahcertified.org/)
+
+***
+## News
+
+[nzove-water-plants-get-upgrade-kigali-nears-100-water-access](https://www.newtimes.co.rw/news/nzove-water-plants-get-upgrade-kigali-nears-100-water-access)
