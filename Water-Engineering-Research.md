@@ -17,3 +17,5 @@
 [Stanford Water In The West](http://waterinthewest.stanford.edu/programs/sustainable-groundwater)
 
 [Towards Sustainable Groundwater](https://youtu.be/_B0k8b--_1o)
+
+[Aquifer Explanation Animation ](https://youtu.be/MeeYy-dVzJU)
